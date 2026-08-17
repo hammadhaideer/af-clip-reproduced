@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this reproduction, cite both this repository and the original AF-CLIP paper."
+title: "AF-CLIP Reproduced: Six-Dataset Zero-Shot Industrial Evaluation"
+type: software
+authors:
+  - family-names: Haider
+    given-names: Hammad Ali
+version: 1.0.0
+date-released: 2026-08-17
+license: MIT
+repository-code: "https://github.com/hammadhaideer/af-clip-reproduced"
+keywords:
+  - anomaly detection
+  - zero-shot learning
+  - CLIP
+  - reproducibility
+  - computer vision
+preferred-citation:
+  type: conference-paper
+  title: "AF-CLIP: Zero-Shot Anomaly Detection via Anomaly-Focused CLIP Adaptation"
+  authors:
+    - family-names: Fang
+      given-names: Qingqing
+    - family-names: Lv
+      given-names: Wenxi
+    - family-names: Su
+      given-names: Qinliang
+  year: 2025
+  conference:
+    name: "ACM International Conference on Multimedia"
+  doi: "10.1145/3746027.3755635"

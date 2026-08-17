@@ -1,0 +1,6 @@
+dataset,sample_cls_auroc,sample_cls_ap,pixel_auroc,pixel_pro
+mvtec,92.9,96.8,92.3,85.7
+visa,88.5,90.0,96.2,88.7
+btad,94.3,95.2,94.4,78.3
+dtd,97.9,99.1,98.6,93.8
+dagm,98.7,94.6,97.1,93.1

@@ -1,0 +1,68 @@
+[
+  {
+    "dataset": "btad",
+    "sample_cls_auroc": 94.3332,
+    "sample_cls_ap": 95.2645,
+    "sample_cls_max_f1": 91.007,
+    "pixel_auroc": 94.4063,
+    "pixel_ap": 41.8938,
+    "pixel_max_f1": 47.5151,
+    "pixel_pro": 78.3778,
+    "source_log": "btad.log"
+  },
+  {
+    "dataset": "dagm",
+    "sample_cls_auroc": 98.6646,
+    "sample_cls_ap": 94.6088,
+    "sample_cls_max_f1": 91.9965,
+    "pixel_auroc": 97.1271,
+    "pixel_ap": 49.2363,
+    "pixel_max_f1": 50.4303,
+    "pixel_pro": 93.1027,
+    "source_log": "dagm.log"
+  },
+  {
+    "dataset": "dtd",
+    "sample_cls_auroc": 97.9361,
+    "sample_cls_ap": 99.1458,
+    "sample_cls_max_f1": 97.0026,
+    "pixel_auroc": 98.5738,
+    "pixel_ap": 66.4626,
+    "pixel_max_f1": 62.9182,
+    "pixel_pro": 93.8202,
+    "source_log": "dtd.log"
+  },
+  {
+    "dataset": "mvtec",
+    "sample_cls_auroc": 92.9203,
+    "sample_cls_ap": 96.7512,
+    "sample_cls_max_f1": 92.8987,
+    "pixel_auroc": 92.3419,
+    "pixel_ap": 46.4875,
+    "pixel_max_f1": 47.8084,
+    "pixel_pro": 85.651,
+    "source_log": "mvtec.log"
+  },
+  {
+    "dataset": "mvtec_loco",
+    "sample_cls_auroc": 59.4508,
+    "sample_cls_ap": 74.1329,
+    "sample_cls_max_f1": 77.3945,
+    "pixel_auroc": 63.8507,
+    "pixel_ap": 9.9409,
+    "pixel_max_f1": 15.4429,
+    "pixel_pro": 58.5914,
+    "source_log": "mvtec_loco.log"
+  },
+  {
+    "dataset": "visa",
+    "sample_cls_auroc": 88.4788,
+    "sample_cls_ap": 89.8979,
+    "sample_cls_max_f1": 85.244,
+    "pixel_auroc": 96.2452,
+    "pixel_ap": 26.9294,
+    "pixel_max_f1": 33.5811,
+    "pixel_pro": 88.7214,
+    "source_log": "visa.log"
+  }
+]

@@ -1,0 +1,8 @@
+AF-CLIP upstream source
+Repository: https://github.com/Faustinaqq/AF-CLIP
+Revision recorded in source-archive comment: bb7edec4128a76f29cb573cd3002538bf250b2fe
+Original GitHub source ZIP SHA-256: 2cb42b5a2b94b0b39aed6d54d755ffb96ea4c08bee4989c63c34e333db124261
+
+The revision identifier was recovered from the comment field
+of the original GitHub-generated source archive used to prepare
+the experimental AF-CLIP source tree.

@@ -1,0 +1,24 @@
+name: afclip-repro
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+dependencies:
+  - python=3.10
+  - pip
+  - pytorch=2.1
+  - torchvision
+  - pytorch-cuda=12.1
+  - numpy<2
+  - pandas>=2
+  - scipy
+  - scikit-learn
+  - scikit-image
+  - pillow
+  - opencv
+  - tqdm
+  - tabulate
+  - pyyaml
+  - pip:
+      - ftfy>=6.1
+      - regex>=2023.10
