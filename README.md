@@ -6,15 +6,15 @@ This repository is an independent reproducibility wrapper. It pins the upstream 
 
 ## Reproduction status
 
-The five paper-reported industrial benchmarks match the published results at the paper's one-decimal precision. MVTec-LOCO is included as an additional cross-dataset evaluation.
+The committed aggregate tables report agreement with five paper-reported industrial benchmarks at one-decimal precision, plus an MVTec-LOCO extension. However, the six sanitized raw logs required by the default verifier are absent from the public Git tree. Treat these as reported summary values rather than a fully independently verifiable reproduction archive.
 
 | Dataset | Source weights | Image AUROC | Image AP | Pixel AUROC | Pixel PRO | Status |
 |---|---|---:|---:|---:|---:|---|
-| MVTec-AD | VisA | 92.92 | 96.75 | 92.34 | 85.65 | Matches paper |
-| VisA | MVTec-AD | 88.48 | 89.90 | 96.25 | 88.72 | Matches paper |
-| BTAD | MVTec-AD | 94.33 | 95.26 | 94.41 | 78.38 | Matches paper |
-| DTD-Synthetic | MVTec-AD | 97.94 | 99.15 | 98.57 | 93.82 | Matches paper |
-| DAGM | MVTec-AD | 98.66 | 94.61 | 97.13 | 93.10 | Matches paper |
+| MVTec-AD | VisA | 92.92 | 96.75 | 92.34 | 85.65 | Reported match |
+| VisA | MVTec-AD | 88.48 | 89.90 | 96.25 | 88.72 | Reported match |
+| BTAD | MVTec-AD | 94.33 | 95.26 | 94.41 | 78.38 | Reported match |
+| DTD-Synthetic | MVTec-AD | 97.94 | 99.15 | 98.57 | 93.82 | Reported match |
+| DAGM | MVTec-AD | 98.66 | 94.61 | 97.13 | 93.10 | Reported match |
 | MVTec-LOCO | MVTec-AD | 59.45 | 74.13 | 63.85 | 58.59 | Extension |
 
 All values are percentages and macro-averaged across dataset categories. Complete category-level values are generated from the sanitized raw logs by `scripts/parse_afclip_results.py`.
@@ -35,7 +35,7 @@ Not included:
 - Medical datasets from the original paper.
 - Upstream AF-CLIP source code or pretrained weights.
 
-The repository is complete for the stated six-dataset zero-shot scope.
+The launch and compatibility wrapper supports the stated six-dataset zero-shot scope. The public evidence archive is incomplete until the corresponding sanitized raw logs are available and the default verifier passes.
 
 ## Upstream source
 
@@ -128,7 +128,7 @@ Before result logs have been collected, the portable repository overlay itself c
 python scripts/verify_repository.py --structure-only
 ```
 
-The default final verification is intentionally stricter: it requires sanitized raw logs for all six datasets plus the generated category-level CSV and JSON summary.
+The default final verification is intentionally stricter: it requires sanitized raw logs for all six datasets plus the generated category-level CSV and JSON summary. In the current public checkout it fails because those logs are missing. `--structure-only` checks the wrapper and summary tables; it does not establish completed inference or raw-log provenance. Do not reconstruct synthetic logs from aggregate values.
 
 ## Repository layout
 
