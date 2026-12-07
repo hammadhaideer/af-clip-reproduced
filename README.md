@@ -4,6 +4,8 @@
   <img src="assets/evidence-status.svg" alt="AF-CLIP public evidence status" width="100%">
 </p>
 
+[![Structure check](https://github.com/hammadhaideer/af-clip-reproduced/actions/workflows/structure-check.yml/badge.svg)](https://github.com/hammadhaideer/af-clip-reproduced/actions/workflows/structure-check.yml)
+
 Reproducible zero-shot evaluation of **AF-CLIP: Zero-Shot Anomaly Detection via Anomaly-Focused CLIP Adaptation** (ACM Multimedia 2025) on six industrial anomaly-detection benchmarks.
 
 This repository is an independent reproducibility wrapper. It pins the upstream source revision, applies deterministic compatibility fixes, verifies checkpoint hashes, provides portable launch and parsing scripts, and publishes category-level and aggregate results.
@@ -40,6 +42,8 @@ Not included:
 - Upstream AF-CLIP source code or pretrained weights.
 
 The launch and compatibility wrapper supports the stated six-dataset zero-shot scope. The public evidence archive is incomplete until the corresponding sanitized raw logs are available and the default verifier passes.
+
+The GitHub Actions badge above reports only the `--structure-only` check. It does not mean the six raw logs are present or that the full evidence verifier passes.
 
 ## Upstream source
 
