@@ -1,5 +1,9 @@
 # AF-CLIP Reproduced
 
+<p align="center">
+  <img src="assets/evidence-status.svg" alt="AF-CLIP public evidence status" width="100%">
+</p>
+
 Reproducible zero-shot evaluation of **AF-CLIP: Zero-Shot Anomaly Detection via Anomaly-Focused CLIP Adaptation** (ACM Multimedia 2025) on six industrial anomaly-detection benchmarks.
 
 This repository is an independent reproducibility wrapper. It pins the upstream source revision, applies deterministic compatibility fixes, verifies checkpoint hashes, provides portable launch and parsing scripts, and publishes category-level and aggregate results.
@@ -134,6 +138,8 @@ The default final verification is intentionally stricter: it requires sanitized 
 
 ```text
 .
+├── assets/
+│   └── evidence-status.svg
 ├── checksums/                 checkpoint hashes only
 ├── compat/                    deterministic upstream compatibility layer
 ├── docs/                      protocol details
