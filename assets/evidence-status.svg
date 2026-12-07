@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="286" viewBox="0 0 1200 286" role="img" aria-labelledby="title desc">
+<title id="title">AF-CLIP evidence status</title>
+<desc id="desc">The repository contains summary tables and compatibility utilities, but the six sanitized raw logs required by the full verifier are not present in the public checkout.</desc>
+<rect width="1200" height="286" rx="18" fill="#f7f9fc"/>
+<text x="34" y="42" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="2" fill="#55718b">PUBLIC REPOSITORY EVIDENCE STATUS</text>
+<g font-family="Inter,Segoe UI,Arial,sans-serif">
+  <rect x="30" y="70" width="350" height="150" rx="13" fill="#fff" stroke="#d4e0ea"/>
+  <rect x="30" y="70" width="350" height="7" rx="3.5" fill="#568b91"/>
+  <circle cx="62" cy="112" r="9" fill="#4d8c77"/>
+  <text x="84" y="118" fill="#17344e" font-size="18" font-weight="700">Available</text>
+  <text x="52" y="153" fill="#61778b" font-size="14">Aggregate and category tables</text>
+  <text x="52" y="176" fill="#61778b" font-size="14">Compatibility and checksum utilities</text>
+  <text x="52" y="199" fill="#61778b" font-size="14">Pinned upstream source revision</text>
+  <rect x="425" y="70" width="350" height="150" rx="13" fill="#fff" stroke="#e7d8cb"/>
+  <rect x="425" y="70" width="350" height="7" rx="3.5" fill="#b17b51"/>
+  <circle cx="457" cy="112" r="9" fill="#bd8051"/>
+  <text x="479" y="118" fill="#17344e" font-size="18" font-weight="700">Not in public archive</text>
+  <text x="447" y="153" fill="#61778b" font-size="14">Six sanitized raw evaluation logs</text>
+  <text x="447" y="176" fill="#61778b" font-size="14">Required by the full verifier</text>
+  <text x="447" y="199" fill="#61778b" font-size="14">Do not reconstruct from aggregate values</text>
+  <rect x="820" y="70" width="350" height="150" rx="13" fill="#fff" stroke="#d4e0ea"/>
+  <rect x="820" y="70" width="350" height="7" rx="3.5" fill="#426d91"/>
+  <text x="842" y="118" fill="#17344e" font-size="18" font-weight="700">Verification boundary</text>
+  <text x="842" y="153" fill="#61778b" font-size="14">Structure-only check is available</text>
+  <text x="842" y="176" fill="#61778b" font-size="14">Full evidence verification remains pending</text>
+  <text x="842" y="199" fill="#61778b" font-size="14">Summary agreement ≠ raw-log audit</text>
+</g>
+<text x="34" y="257" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" fill="#6a8094">Status is intentionally explicit so readers can distinguish reported aggregate results from a fully auditable reproduction archive.</text>
+</svg>
